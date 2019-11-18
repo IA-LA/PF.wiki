@@ -2,7 +2,7 @@ Esta herramienta de extracción de foros funciona sobre la exportación de los e
 
 ## Manual de ejecución
 
-_python __main__.py OPCIONES_
+_python \__main\__.py OPCIONES_
 
 ### Opciones de ejecución del script en base a los parámetros de la línea de comandos sys.argv
 
