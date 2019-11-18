@@ -2,7 +2,7 @@ Esta herramienta de extracción de foros funciona sobre la exportación de los e
 
 ## Manual de ejecución
 
-Opciones de ejecución del script en base a los parámetros de la línea de comandos sys.argv
+### Opciones de ejecución del script en base a los parámetros de la línea de comandos sys.argv
 
      - 2 parámetros: (ejecuta sobre un único fichero SIN información en el nombre)
          # FICHERO         sys.argv[1]:    "D:\ruta\nombre.txt"
